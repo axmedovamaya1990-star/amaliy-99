@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый сайт</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Добро пожаловать!</h1>
+
+    <p>Это мой первый сайт.</p>
+
+    <h2>Обо мне</h2>
+
+    <p>Я изучаю HTML и CSS.</p>
+
+</body>
+</html>
